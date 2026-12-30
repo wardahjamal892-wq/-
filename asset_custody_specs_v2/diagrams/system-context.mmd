@@ -1,0 +1,8 @@
+flowchart LR
+ U[مستخدم محلي] --> W[تطبيق WPF]
+ W --> A[Application]
+ A --> D[Domain]
+ A --> I[Infrastructure]
+ I --> DB[(SQLite محلية)]
+ I --> F[المرفقات والنسخ المحلية]
+ X[الشبكة والإنترنت] -. محظور .- W

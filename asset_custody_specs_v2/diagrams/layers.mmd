@@ -1,0 +1,7 @@
+flowchart TB
+ P[Presentation WPF MVVM] --> A[Application Use Cases Validation Authorization]
+ A --> D[Domain Entities Rules]
+ I[Infrastructure SQLite Files Backup PDF Excel] -. implements .-> A
+ T[Tests] --> A
+ T --> D
+ T --> I
